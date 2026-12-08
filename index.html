@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EarthOS — The Operating System of a New Earth | World360, World369, Aura</title>
+<meta name="description" content="EarthOS is a free, Earth-centred platform to find places, people and gatherings that care for the Earth — with World360 for venues, World369 for everyday impact, ECE for music and fair rewards, and Aura as your guide.">
+<meta name="keywords" content="EarthOS, World360, World369, Aura AI guide, Earth Collectiv Exchange, ECE, regenerative, conscious venues, free POS, sustainable travel, QLPA">
+<meta name="author" content="EarthOS">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050816">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://world-360.github.io/">
+<link rel="alternate" hreflang="en" href="https://world-360.github.io/">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EarthOS">
+<meta property="og:title" content="EarthOS — The Operating System of a New Earth">
+<meta property="og:description" content="Find places, people and gatherings that care for the Earth. One ecosystem of places, people, music and value, with Aura as your guide.">
+<meta property="og:url" content="https://world-360.github.io/">
+<meta property="og:image" content="https://world-360.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EarthOS logo over a mountain horizon at dawn: The Operating System of a New Earth">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EarthOS — The Operating System of a New Earth">
+<meta name="twitter:description" content="Find places, people and gatherings that care for the Earth — with Aura as your guide.">
+<meta name="twitter:image" content="https://world-360.github.io/assets/img/og.jpg">
+
+<link rel="preload" as="image" href="/assets/img/earthos.webp" type="image/webp">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://earthos.world/#org",
+      "name": "EarthOS",
+      "alternateName": ["World-360", "World360", "Earth Collectiv Exchange"],
+      "url": "https://earthos.world",
+      "logo": "https://world-360.github.io/assets/icons/icon-512.png",
+      "email": "michael@earthos.world",
+      "description": "An Earth-centred operating system connecting places, people, music and value — creation, not extraction.",
+      "sameAs": ["https://github.com/World-360", "https://world-360.github.io/"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://world-360.github.io/#website",
+      "url": "https://world-360.github.io/",
+      "name": "EarthOS on GitHub",
+      "inLanguage": "en",
+      "publisher": {"@id": "https://earthos.world/#org"}
+    },
+    {
+      "@type": "ItemList",
+      "name": "The EarthOS ecosystem",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "EarthOS", "description": "The map that connects it all"},
+        {"@type": "ListItem", "position": 2, "name": "ECE — Earth Collectiv Exchange", "description": "Music and fair rewards"},
+        {"@type": "ListItem", "position": 3, "name": "World360", "description": "For venues and places"},
+        {"@type": "ListItem", "position": 4, "name": "World369", "description": "Your everyday impact"},
+        {"@type": "ListItem", "position": 5, "name": "Aura+", "description": "Your guide: just ask"}
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+/* Spacing follows the Fibonacci scale used across EarthOS: 3 5 8 13 21 34 55 89 144 */
+:root{
+  --bg:#050816; --bg-2:#0B1220; --line:#1F2937; --ink:#F5F1E8; --muted:#A8AEBB; --soft:#7C8494;
+  --gold:#DCC08D; --gold-2:#EADBB8; --green:#14B8A6;
+  --serif:"Cormorant Garamond","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Outfit",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --s3:3px;--s5:5px;--s8:8px;--s13:13px;--s21:21px;--s34:34px;--s55:55px;--s89:89px;--s144:144px;
+  --max:1180px; --r:13px;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#F7F3EA;--bg-2:#FFFFFF;--line:#E4DCCB;--ink:#17201C;--muted:#4C564F;--soft:#6B7268;--gold:#8A6A2E;--gold-2:#6E5424}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.618 var(--sans);text-rendering:optimizeLegibility}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:5px}
+.skip{position:absolute;left:-999px;top:var(--s8)}
+.skip:focus{left:var(--s8);background:var(--gold);color:#050816;padding:var(--s8) var(--s13);z-index:9}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--s21)}
+@media (min-width:768px){.wrap{padding:0 var(--s34)}}
+
+/* header */
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:55px;gap:var(--s13)}
+.brand{display:flex;align-items:center;gap:var(--s8);text-decoration:none;font:500 21px/1 var(--serif);letter-spacing:.02em}
+.brand img{width:34px;height:34px}
+.brand em{font-style:italic;color:var(--gold)}
+nav ul{list-style:none;display:flex;gap:var(--s21);margin:0;padding:0}
+nav a{text-decoration:none;color:var(--muted);font-size:16px;padding:var(--s13) 0;display:inline-block}
+nav a:hover{color:var(--ink)}
+@media (max-width:719px){nav .hide-s{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,22,.35),rgba(5,8,22,.92) 78%)}
+.hero .wrap{position:relative;z-index:1;padding-top:var(--s89);padding-bottom:var(--s89);text-align:center;color:#F5F1E8}
+.hero .mark{width:89px;height:89px;margin:0 auto var(--s21)}
+.kicker{font:500 13px/1.4 var(--sans);letter-spacing:.21em;text-transform:uppercase;color:#DCC08D;margin:0 0 var(--s21)}
+h1{font:500 clamp(42px,8vw,89px)/1.05 var(--serif);margin:0 auto var(--s21);max-width:14ch;letter-spacing:-.005em}
+.lede{font-size:clamp(18px,2.2vw,21px);color:#D9DCE3;max-width:38ch;margin:0 auto var(--s34)}
+.ctas{display:flex;flex-wrap:wrap;gap:var(--s13);justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:var(--s13) var(--s34);border-radius:999px;text-decoration:none;font-weight:500;font-size:16px;border:1px solid #DCC08D;transition:background .2s,color .2s}
+.btn.primary{background:#DCC08D;color:#050816}
+.btn.primary:hover{background:#EADBB8}
+.btn.ghost{color:#F5F1E8}
+.btn.ghost:hover{background:rgba(220,192,141,.13)}
+.motto{margin:var(--s55) 0 0;font:italic 400 21px/1.4 var(--serif);color:#DCC08D}
+
+/* sections */
+section{padding:var(--s89) 0}
+@media (max-width:719px){section{padding:var(--s55) 0}}
+.head{display:grid;gap:var(--s13);margin-bottom:var(--s55);max-width:720px}
+h2{font:500 clamp(34px,5vw,55px)/1.1 var(--serif);margin:0}
+.head p{margin:0;color:var(--muted)}
+h3{font:600 21px/1.3 var(--sans);margin:0 0 var(--s5)}
+
+/* ecosystem */
+.eco{display:grid;gap:var(--s21);grid-template-columns:1fr}
+@media (min-width:640px){.eco{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.eco{grid-template-columns:repeat(6,1fr)}.eco .card{grid-column:span 2}.eco .card:nth-child(1),.eco .card:nth-child(2){grid-column:span 3}}
+.card{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:1.618/1;object-fit:cover;width:100%}
+.card .body{padding:var(--s21)}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.tag{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin-bottom:var(--s8)}
+
+/* today: 1.618fr : 1fr feature rows */
+.today{display:grid;gap:var(--s55)}
+.row{display:grid;gap:var(--s34);align-items:center}
+@media (min-width:860px){.row{grid-template-columns:1.618fr 1fr}.row.flip{grid-template-columns:1fr 1.618fr}.row.flip figure{order:2}}
+.row figure{margin:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.row p{color:var(--muted);margin:0 0 var(--s21)}
+.link{color:var(--gold);text-decoration:none;font-weight:500;display:inline-flex;min-height:44px;align-items:center}
+.link:hover{text-decoration:underline}
+
+/* principles */
+.band{background:var(--bg-2);border-block:1px solid var(--line)}
+.grid3{display:grid;gap:var(--s34);grid-template-columns:1fr}
+@media (min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.grid3 p{color:var(--muted);margin:0;font-size:16px}
+.num{font:500 34px/1 var(--serif);color:var(--gold);display:block;margin-bottom:var(--s13)}
+
+/* status */
+.status{display:grid;gap:var(--s21)}
+@media (min-width:760px){.status{grid-template-columns:1fr 1fr}}
+.status ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--s8)}
+.status li{padding:var(--s13) var(--s21);border:1px solid var(--line);border-radius:var(--s8);background:var(--bg-2);font-size:16px}
+.status li b{font-weight:600}
+.pill{font:600 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:var(--s5) var(--s8);border-radius:999px;margin-left:var(--s8);vertical-align:middle}
+.now{background:rgba(20,184,166,.15);color:var(--green)}
+.next{background:rgba(220,192,141,.15);color:var(--gold)}
+
+/* repos */
+.repos{display:grid;gap:var(--s13)}
+@media (min-width:760px){.repos{grid-template-columns:1fr 1fr}}
+.repo{display:block;text-decoration:none;padding:var(--s21);border:1px solid var(--line);border-radius:var(--r);background:var(--bg-2);transition:border-color .2s}
+.repo:hover{border-color:var(--gold)}
+.repo p{margin:var(--s5) 0 0;color:var(--muted);font-size:16px}
+.repo code{font:500 16px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--gold)}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:var(--s55) 0 var(--s34);color:var(--soft);font-size:16px}
+.foot{display:grid;gap:var(--s34)}
+@media (min-width:760px){.foot{grid-template-columns:1.618fr 1fr}}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--s8) var(--s21)}
+footer a{text-decoration:none;color:var(--muted);display:inline-flex;min-height:44px;align-items:center}
+footer a:hover{color:var(--ink)}
+.copy{margin-top:var(--s21);font-size:13px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="EarthOS home">
+      <img src="/assets/logo.svg" alt="" width="34" height="34">
+      <span>Earth<em>OS</em></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#ecosystem">Ecosystem</a></li>
+        <li class="hide-s"><a href="#today">Today</a></li>
+        <li class="hide-s"><a href="#principles">Principles</a></li>
+        <li><a href="https://earthos.world" rel="noopener">earthos.world</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="bgimg" src="/assets/img/earthos.webp" alt="" width="960" height="544" fetchpriority="high">
+    <div class="wrap">
+      <img class="mark" src="/assets/logo.svg" alt="EarthOS logo: a ring with a sun rising on the horizon where two rivers meet" width="89" height="89">
+      <p class="kicker">Explore · Ask Aura · Gather</p>
+      <h1 id="hero-title">The Operating System of a New Earth</h1>
+      <p class="lede">One living ecosystem of places, people, music and value — with Aura as your guide. Find places, people and gatherings that care for the Earth.</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://earthos.world" rel="noopener">Enter EarthOS — free</a>
+        <a class="btn ghost" href="#ecosystem">See the ecosystem</a>
+      </div>
+      <p class="motto">Creation, not extraction.</p>
+    </div>
+  </section>
+
+  <section id="ecosystem" aria-labelledby="eco-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">Five parts, one Earth</span>
+        <h2 id="eco-title">The EarthOS ecosystem</h2>
+        <p>Each part does one job well, and together they form one calm, connected system for people, places and the planet.</p>
+      </div>
+      <div class="eco">
+        <article class="card">
+          <img src="/assets/img/earthos.webp" alt="Aerial view of a green landscape at first light" width="960" height="544" loading="lazy" decoding="async">
+          <div class="body"><span class="tag">Core</span><h3>EarthOS</h3><p>The map that connects it all — identity, consent and provenance at the heart.</p></div>
+        </article>
+        <article class="card">
+          <img src="/assets/img/aura.webp" alt="Soft glowing light in a night forest, representing Aura" width="960" height="544" loading="lazy" decoding="async">
+          <div class="body"><span class="tag">Guide</span><h3>Aura+</h3><p>Your guide: just ask. Places, events and journeys, in conversation.</p></div>
+        </article>
+        <article class="card">
+          <img src="/assets/img/world360.webp" alt="A welcoming venue space, representing World360" width="960" height="544" loading="lazy" decoding="async">
+          <div class="body"><span class="tag">Venues</span><h3>World360</h3><p>For venues and places — run tables, sales and team, and be found.</p></div>
+        </article>
+        <article class="card">
+          <img src="/assets/img/world369.webp" alt="Everyday life in nature, representing World369" width="960" height="544" loading="lazy" decoding="async">
+          <div class="body"><span class="tag">People</span><h3>World369</h3><p>Your everyday impact — discovery, bookings and a clear view of what your choices support.</p></div>
+        </article>
+        <article class="card">
+          <img src="/assets/img/ece.webp" alt="Music and gathering, representing the Earth Collectiv Exchange" width="960" height="544" loading="lazy" decoding="async">
+          <div class="body"><span class="tag">Creators</span><h3>ECE</h3><p>Earth Collectiv Exchange — music, art and fair rewards for creators.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="today" class="band" aria-labelledby="today-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">Open now</span>
+        <h2 id="today-title">What you can do today</h2>
+        <p>Free to start, no sign-in needed to look around.</p>
+      </div>
+      <div class="today">
+        <div class="row">
+          <figure><img src="/assets/img/today-map.jpg" alt="The EarthOS map showing places that care for the Earth" width="1160" height="772" loading="lazy" decoding="async"></figure>
+          <div><h3>Explore the map</h3><p>Discover places that care for the Earth. The map shows sample places for now while the first circle of venues joins.</p><a class="link" href="https://earthos.world" rel="noopener">Open the map →</a></div>
+        </div>
+        <div class="row flip">
+          <figure><img src="/assets/img/today-journeys.jpg" alt="Guided journeys through feelings, nature, making, people, learning and quiet" width="1160" height="772" loading="lazy" decoding="async"></figure>
+          <div><h3>Take a journey</h3><p>Six guided paths — feelings, nature, making, people, learning and quiet.</p><a class="link" href="https://earthos.world" rel="noopener">See the journeys →</a></div>
+        </div>
+        <div class="row">
+          <figure><img src="/assets/img/today-pos.jpg" alt="World360 point-of-sale demo running a venue's tables, sales and team" width="1224" height="736" loading="lazy" decoding="async"></figure>
+          <div><h3>Try World360 POS</h3><p>A working demo that runs a venue's tables, sales and team. Connecting existing POS systems is coming soon.</p><a class="link" href="https://earthos.world" rel="noopener">See World360 POS →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="principles" aria-labelledby="pr-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">QLPA</span>
+        <h2 id="pr-title">Built on care, consent and coherence</h2>
+        <p>Every part of EarthOS is checked against our Quantum Love Protection Architecture: it should serve living systems and harm no person, data or system.</p>
+      </div>
+      <div class="grid3">
+        <div><span class="num">3</span><h3>Consent first</h3><p>Nothing is collected, shared or automated without clear permission — and you can always leave and take your data with you.</p></div>
+        <div><span class="num">6</span><h3>Less is more</h3><p>The least data, energy and complexity needed to do the job. No hidden tracking, no extraction.</p></div>
+        <div><span class="num">9</span><h3>Open and accountable</h3><p>Traceable decisions, reversible actions, and an honest line between what works today and what is still a vision.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="st-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">Honest status</span>
+        <h2 id="st-title">Working now, and coming next</h2>
+      </div>
+      <div class="status">
+        <ul aria-label="Working now">
+          <li><b>Explore map</b><span class="pill now">Live</span></li>
+          <li><b>Guided journeys</b><span class="pill now">Live</span></li>
+          <li><b>Ask Aura</b> — free to start<span class="pill now">Live</span></li>
+          <li><b>World360 POS demo</b><span class="pill now">Live</span></li>
+        </ul>
+        <ul aria-label="Coming next">
+          <li><b>Earth Pulse</b> — community numbers<span class="pill next">Next</span></li>
+          <li><b>Private threads</b> — ad-free, yours<span class="pill next">Next</span></li>
+          <li><b>Creator pages, events and tickets</b><span class="pill next">Next</span></li>
+          <li><b>Music and art</b><span class="pill next">Next</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="code" aria-labelledby="code-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">On GitHub</span>
+        <h2 id="code-title">Watch it being built</h2>
+        <p>EarthOS is built in the open, step by step. Public repositories of the World-360 organisation:</p>
+      </div>
+      <div class="repos">
+        <a class="repo" href="https://github.com/World-360/world369" rel="noopener"><code>World-360/world369</code><p>Early World369 prototype — the people's assistant for discovery and bookings. Archived.</p></a>
+        <a class="repo" href="https://github.com/World-360/website-new" rel="noopener"><code>World-360/website-new</code><p>An earlier EarthOS website experiment, built with StackBlitz. Archived.</p></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="/" aria-label="EarthOS home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Earth<em>OS</em></span></a>
+        <p>No extraction. Only resonance.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="https://earthos.world" rel="noopener">earthos.world</a></li>
+          <li><a href="https://github.com/World-360" rel="noopener">GitHub</a></li>
+          <li><a href="mailto:michael@earthos.world">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copy">© 2026 EarthOS. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
